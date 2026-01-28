@@ -98,4 +98,11 @@ return [
          */
         'isolate_workers' => env('ACTIVEMQ_HORIZON_ISOLATE', true),
     ],
+
+    'stomp_context' => [
+        'ssl' => [
+            'local_pk' => resource_path('kafka-leon-collaterals_SSLCertificateKeyFile.key'),
+            'passphrase' => 'password'
+        ]
+    ]
 ];
